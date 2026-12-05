@@ -42,6 +42,15 @@ The dataset contains eight order statuses. Most orders were marked as `delivered
 The cancellation rate among repeat orders was approximately three times higher than among first orders. The dataset does not identify who initiated the cancellations or why they occurred.
 
 **SQL:** [03_order_cancellation_analysis.sql](sql/03_order_cancellation_analysis.sql)
+### 4. Payment Approval Data Quality
+
+Identified **14 delivered orders** without recorded payment approval dates. All 14 have associated boleto payment records and were placed in January–February 2017.
+
+Among 559 delivered boleto orders placed during these two months, the missing approval rate was **2.50%**.
+
+The underlying cause remains unknown. The investigation highlights the importance of validating data completeness and consistency across related tables.
+
+**SQL:** [05_payment_approval_data_quality.sql](sql/05_payment_approval_data_quality.sql)
 
 ## Project Status
 
